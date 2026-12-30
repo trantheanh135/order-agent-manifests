@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
         - name: customer-frontend
-          image: ghcr.io/trantheanh135/order-agent-customer-frontend:7a2938d6023d341a8763e0d2450c8ca965550643
+          image: ghcr.io/trantheanh135/order-agent-customer-frontend:8f5b5335c6c6ad14996a3481e5c853f0ea88a2fc
           ports:
             - containerPort: 80
           readinessProbe:
